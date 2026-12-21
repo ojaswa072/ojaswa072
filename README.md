@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/ojaswa072">
-  <img src="./assets/header.svg" width="100%" alt="Ojaswa — Backend Engineer Field Note" />
+  <img src="assets/header.svg" width="100%" alt="Ojaswa — Backend Engineer Field Note" />
 </a>
 
 <p>
@@ -13,7 +13,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
 I build backend systems, serverless services, and API tooling meant for security teams. Most of my time goes into Python, SQL, and Cloudflare Workers.
 
@@ -39,7 +39,7 @@ Built for open-source security teams. Redacts PII, summarizes incoming reports, 
 
 [Live site](https://toasty.owaspblt.org/) · [Source](https://git.owaspblt.org/BLT/BLT-Toasty)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Experience
 
@@ -66,7 +66,7 @@ Built for open-source security teams. Redacts PII, summarizes incoming reports, 
 
 **Also:** Unit testing · CI/CD automation · Data structures & algorithms · Cloud & API security fundamentals
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Activity
 
@@ -77,11 +77,11 @@ Built for open-source security teams. Redacts PII, summarizes incoming reports, 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ojaswa072&hide_border=true&background=0d1117&ring=d96b52&fire=f0be4a&currStreakLabel=f0be4a&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=c9d1d9&dates=8b949e" height="150" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ojaswa072&hide_border=true&bg_color=0d1117&color=e6edf3&line=d96b52&point=f0be4a&area=true&area_color=f0be4a&height=250" width="100%" alt="Contribution Graph" />
-
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ojaswa072&theme=github-compact&hide_border=true&bg_color=0d1117&color=e6edf3&line=d96b52&point=f0be4a&area=true&height=250" width="100%" alt="Contribution Graph" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### Contact
 
@@ -96,3 +96,14 @@ Open to **Backend Engineer · Security Engineer · Python Developer · Software 
 ```bash
 $ sudo brew install coffee --for ojaswa
 ==> Sponsor on GitHub: [https://github.com/sponsors/ojaswa072](https://github.com/sponsors/ojaswa072)
+```
+
+<a href="https://github.com/sponsors/ojaswa072">
+  <img src="https://img.shields.io/badge/Run_it-Sponsor_on_GitHub-c84b31?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=24211e" alt="Sponsor on GitHub" />
+</a>
+
+</div>
+
+<br />
+
+<img src="assets/footer.svg" width="100%" alt="Order 072 - Thank you for stopping by" />

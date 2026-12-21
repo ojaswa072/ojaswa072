@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="900" height="134" role="img" aria-label="Receipt ticket footer — Thank you for stopping by">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="900" height="134" role="img" aria-label="Receipt ticket footer - Thank you for stopping by">
   <defs>
-    <filter id="ticket-shadow" x="-3%" y="-10%" width="108%" height="130%">
-      <feDropShadow dx="3" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.26" />
-    </filter>
     <filter id="stamp-ink" x="-8%" y="-8%" width="116%" height="116%">
       <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="9" result="n" />
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G" />
     </filter>
   </defs>
 
   
-  <path d="M 52 14 H 848 V 104 L 832 114 L 816 104 L 800 114 L 784 104 L 768 114 L 752 104 L 736 114 L 720 104 L 704 114 L 688 104 L 672 114 L 656 104 L 640 114 L 624 104 L 608 114 L 592 104 L 576 114 L 560 104 L 544 114 L 528 104 L 512 114 L 496 104 L 480 114 L 464 104 L 448 114 L 432 104 L 416 114 L 400 104 L 384 114 L 368 104 L 352 114 L 336 104 L 320 114 L 304 104 L 288 114 L 272 104 L 256 114 L 240 104 L 224 114 L 208 104 L 192 114 L 176 104 L 160 114 L 144 104 L 128 114 L 112 104 L 96 114 L 80 104 L 64 114 L 52 104 Z" fill="#f6f0e4" stroke="#c9bfa9" stroke-width="1.1" filter="url(#ticket-shadow)" />
+  <path transform="translate(4 6)" d="M 52 14 H 848 V 104 L 832 114 L 816 104 L 800 114 L 784 104 L 768 114 L 752 104 L 736 114 L 720 104 L 704 114 L 688 104 L 672 114 L 656 104 L 640 114 L 624 104 L 608 114 L 592 104 L 576 114 L 560 104 L 544 114 L 528 104 L 512 114 L 496 104 L 480 114 L 464 104 L 448 114 L 432 104 L 416 114 L 400 104 L 384 114 L 368 104 L 352 114 L 336 104 L 320 114 L 304 104 L 288 114 L 272 104 L 256 114 L 240 104 L 224 114 L 208 104 L 192 114 L 176 104 L 160 114 L 144 104 L 128 114 L 112 104 L 96 114 L 80 104 L 64 114 L 52 104 Z" fill="#000000" fill-opacity="0.24" />
+
+  
+  <path d="M 52 14 H 848 V 104 L 832 114 L 816 104 L 800 114 L 784 104 L 768 114 L 752 104 L 736 114 L 720 104 L 704 114 L 688 104 L 672 114 L 656 104 L 640 114 L 624 104 L 608 114 L 592 104 L 576 114 L 560 104 L 544 114 L 528 104 L 512 114 L 496 104 L 480 114 L 464 104 L 448 114 L 432 104 L 416 114 L 400 104 L 384 114 L 368 104 L 352 114 L 336 104 L 320 114 L 304 104 L 288 114 L 272 104 L 256 114 L 240 104 L 224 114 L 208 104 L 192 114 L 176 104 L 160 114 L 144 104 L 128 114 L 112 104 L 96 114 L 80 104 L 64 114 L 52 104 Z" fill="#f6f0e4" stroke="#c9bfa9" stroke-width="1.1" />
 
   
   <line x1="72" y1="31" x2="828" y2="31" stroke="#b9af9b" stroke-width="1.1" stroke-dasharray="5 5" />
