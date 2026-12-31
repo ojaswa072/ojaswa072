@@ -5,6 +5,7 @@
 </a>
 
 <p>
+  <a href="https://ojaswa-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-f0be4a?style=flat-square&logo=vercel&logoColor=white&labelColor=24211e" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ojaswa07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=24211e" alt="LinkedIn" /></a>
   <a href="https://gitlab.com/Ojaswa072"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white&labelColor=24211e" alt="GitLab" /></a>
   <a href="mailto:ojaswa717@gmail.com"><img src="https://img.shields.io/badge/Email-ojaswa717%40gmail.com-c84b31?style=flat-square&logo=gmail&logoColor=white&labelColor=24211e" alt="Email" /></a>
@@ -87,7 +88,7 @@ Built for open-source security teams. Redacts PII, summarizes incoming reports, 
 
 Open to **Backend Engineer · Security Engineer · Python Developer · Software Engineer** roles.
 
-[ojaswa717@gmail.com](mailto:ojaswa717@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ojaswa07) · [GitLab](https://gitlab.com/Ojaswa072)
+[Portfolio](https://ojaswa-portfolio.vercel.app/) · [ojaswa717@gmail.com](mailto:ojaswa717@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ojaswa07) · [GitLab](https://gitlab.com/Ojaswa072)
 
 <div align="center">
 
